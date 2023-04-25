@@ -4,3 +4,4 @@
 - 2023-04-23: update README with setup instructions
 - 2023-04-23: wire up wallet connect
 - 2023-04-25: add security notes
+- 2023-04-25: add opensea metadata fields
