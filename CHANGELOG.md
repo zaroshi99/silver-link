@@ -6,3 +6,4 @@
 - 2023-04-25: add security notes
 - 2023-04-25: add opensea metadata fields
 - 2023-04-25: add .env.example
+- 2023-05-01: add opensea metadata fields
