@@ -10,3 +10,4 @@
 - 2023-05-05: add security notes
 - 2023-05-21: optimize tokenURI loop
 - 2023-05-21: add batch mint support
+- 2023-05-21: fix mint logic edge case
