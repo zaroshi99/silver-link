@@ -12,3 +12,4 @@
 - 2023-05-21: add batch mint support
 - 2023-05-21: fix mint logic edge case
 - 2023-05-22: add batch mint support
+- 2023-05-24: style landing page
