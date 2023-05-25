@@ -15,3 +15,4 @@
 - 2023-05-24: style landing page
 - 2023-05-24: add frontend skeleton
 - 2023-05-25: add .env.example
+- 2023-05-25: add CI workflow
