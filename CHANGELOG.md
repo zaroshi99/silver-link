@@ -18,3 +18,4 @@
 - 2023-05-25: add CI workflow
 - 2023-05-25: fix nonce handling in mint
 - 2023-05-30: optimize tokenURI loop
+- 2023-05-30: add opensea metadata fields
