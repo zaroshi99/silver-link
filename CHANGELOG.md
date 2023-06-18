@@ -21,3 +21,4 @@
 - 2023-05-30: add opensea metadata fields
 - 2023-05-31: refactor contract for gas efficiency
 - 2023-06-18: add batch mint support
+- 2023-06-18: configure hardhat network
