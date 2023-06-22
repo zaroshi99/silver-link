@@ -23,3 +23,4 @@
 - 2023-06-18: add batch mint support
 - 2023-06-18: configure hardhat network
 - 2023-06-22: add whitelist merkle verification
+- 2023-06-22: style landing page
