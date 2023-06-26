@@ -27,3 +27,4 @@
 - 2023-06-23: wire up wallet connect
 - 2023-06-23: add CI workflow
 - 2023-06-26: style landing page
+- 2023-06-26: add metadata generation script
