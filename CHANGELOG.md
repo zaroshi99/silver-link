@@ -31,3 +31,4 @@
 - 2023-06-27: fix mint logic edge case
 - 2023-06-27: add metadata generation script
 - 2023-06-27: add whitelist merkle verification
+- 2023-07-03: style landing page
