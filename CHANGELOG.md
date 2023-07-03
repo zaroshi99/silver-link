@@ -33,3 +33,4 @@
 - 2023-06-27: add whitelist merkle verification
 - 2023-07-03: style landing page
 - 2023-07-03: add whitelist merkle verification
+- 2023-07-03: update README with setup instructions
