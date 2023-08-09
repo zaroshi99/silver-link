@@ -37,3 +37,4 @@
 - 2023-07-04: update README with setup instructions
 - 2023-07-04: clean up unused imports
 - 2023-07-06: add whitelist merkle verification
+- 2023-08-09: update license headers
