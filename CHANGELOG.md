@@ -44,3 +44,4 @@
 - 2023-08-11: add security notes
 - 2023-08-11: add initial project scaffold
 - 2023-08-19: refactor contract for gas efficiency
+- 2023-08-19: add initial project scaffold
