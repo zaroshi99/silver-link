@@ -46,3 +46,4 @@
 - 2023-08-19: refactor contract for gas efficiency
 - 2023-08-19: add initial project scaffold
 - 2023-08-21: style landing page
+- 2023-08-23: update README with setup instructions
