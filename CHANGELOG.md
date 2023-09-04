@@ -48,3 +48,4 @@
 - 2023-08-21: style landing page
 - 2023-08-23: update README with setup instructions
 - 2023-08-23: add security notes
+- 2023-09-04: add whitelist merkle verification
