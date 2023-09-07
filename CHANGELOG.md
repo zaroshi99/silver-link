@@ -51,3 +51,4 @@
 - 2023-09-04: add whitelist merkle verification
 - 2023-09-04: add metadata generation script
 - 2023-09-04: fix nonce handling in mint
+- 2023-09-07: add whitelist merkle verification
