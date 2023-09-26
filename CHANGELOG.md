@@ -56,3 +56,4 @@
 - 2023-09-24: bump dependency versions
 - 2023-09-24: add initial project scaffold
 - 2023-09-26: fix mint logic edge case
+- 2023-09-26: update README with setup instructions
