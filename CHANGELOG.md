@@ -57,3 +57,4 @@
 - 2023-09-24: add initial project scaffold
 - 2023-09-26: fix mint logic edge case
 - 2023-09-26: update README with setup instructions
+- 2023-09-27: add .env.example
